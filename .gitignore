@@ -1,0 +1,7 @@
+﻿.claude/
+.gemini/
+.env
+*.pptx
+*.json
+*.tmp
+__pycache__/
